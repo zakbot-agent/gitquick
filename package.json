@@ -1,0 +1,25 @@
+{
+  "name": "gitquick",
+  "version": "1.0.0",
+  "description": "Smart git shortcuts. Common git workflows in one command.",
+  "main": "dist/index.js",
+  "bin": {
+    "gq": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "git",
+    "cli",
+    "shortcuts",
+    "productivity"
+  ],
+  "author": "Zakaria Kone",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
